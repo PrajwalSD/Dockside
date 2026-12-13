@@ -5,12 +5,12 @@
         <item>
         <sparkle:fullReleaseNotesLink>https://github.com/PrajwalSD/Dockside/releases</sparkle:fullReleaseNotesLink>
         <sparkle:releaseNotesLink>https://hachipoo.com/Changelog.html</sparkle:releaseNotesLink>
-            <title>2.9.45</title>
-            <pubDate>Wed, 09 Dec 2026 23:21:17 +0000</pubDate>
-            <sparkle:version>2.9.45</sparkle:version>
-            <sparkle:shortVersionString>2.9.45</sparkle:shortVersionString>
+            <title>2.9.46</title>
+            <pubDate>Sun, 13 Dec 2026 21:14:33 +0000</pubDate>
+            <sparkle:version>2.9.46</sparkle:version>
+            <sparkle:shortVersionString>2.9.46</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://hachipoo.com/distributions/Dockside.dmg" length="31416856" type="application/octet-stream" sparkle:edSignature="4H3irY8RbEKuNYZM1dUmSCxTteqVQCwGL3+sQiLUDfQGcngRbFdx6oKAPWyJQO8rSeql9YyTL4hAJcn3TyHXAA=="/>
+            <enclosure url="https://hachipoo.com/distributions/Dockside.dmg" length="48111432" type="application/octet-stream" sparkle:edSignature="FjuKzoGFU4mA8tUVHB0wHHF6FcGMkUydGfMskr3lYFAwm0BgFUJNP/PKvxrjoNm8nqVEzdzoigkSsvRA6IpbCQ=="/>
         </item>
     </channel>
 </rss>
